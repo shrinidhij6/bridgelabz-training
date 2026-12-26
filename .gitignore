@@ -8,3 +8,6 @@ target/
 bin/
 .env
 .DS_Store
+.classpath
+.project
+.settings/
